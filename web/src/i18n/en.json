@@ -1,0 +1,19 @@
+{
+  "app": {
+    "title": "Help desk",
+    "tagline": "Support ticket application."
+  },
+  "language": {
+    "label": "Language",
+    "names": {
+      "en": "English",
+      "es": "Español"
+    }
+  },
+  "errors": {
+    "not_found": "We couldn't find what you were looking for.",
+    "invalid_json": "The request could not be read. Please try again.",
+    "internal_error": "Something went wrong on our side. Please try again later.",
+    "unknown": "Something went wrong."
+  }
+}

@@ -54,6 +54,14 @@ A small company receives support requests by chat and email. They get lost, nobo
 - **Responsive:** usable from 360 px wide.
 - **Security:** permissions verified on the server, hashed passwords, secrets kept out of the repository.
 - **Testing:** every acceptance criterion has at least one automated test.
+- **Internationalization:** the interface is available in English and Spanish ([decision 005](decisiones/005-i18n-con-react-i18next.md)).
+  - All visible text comes from translation files, not from the code.
+  - The initial language is the saved choice, then the browser language, then English.
+  - A keyboard-accessible, labeled selector changes the language without reloading, and the choice is saved.
+  - `<html lang>` and the page title follow the active language.
+  - English and Spanish have exactly the same translation keys.
+  - The API sends stable error codes, never text meant for the user; the frontend translates them.
+  - Dates and numbers will use the browser's `Intl` with the active language when they first appear (H5).
 
 ## Out of scope for v1
 

@@ -25,6 +25,10 @@ npm run dev -w api              # API at http://localhost:3000 (GET /health)
 npm run dev -w web              # frontend at http://localhost:5173
 ```
 
+## Languages
+
+The interface is available in English and Spanish. The language is the saved choice, then the browser language, then English. Translations live in `web/src/i18n/en.json` and `es.json`; both must have the same keys, which a test checks. The API sends error codes, not text, and the frontend translates them.
+
 ## Quality checks
 
 CI runs the same commands on every pull request:

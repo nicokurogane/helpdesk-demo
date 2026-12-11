@@ -1,0 +1,19 @@
+{
+  "app": {
+    "title": "Mesa de ayuda",
+    "tagline": "Aplicación de tickets de soporte."
+  },
+  "language": {
+    "label": "Idioma",
+    "names": {
+      "en": "English",
+      "es": "Español"
+    }
+  },
+  "errors": {
+    "not_found": "No encontramos lo que buscabas.",
+    "invalid_json": "No se pudo leer la solicitud. Inténtalo de nuevo.",
+    "internal_error": "Algo salió mal de nuestro lado. Inténtalo más tarde.",
+    "unknown": "Algo salió mal."
+  }
+}

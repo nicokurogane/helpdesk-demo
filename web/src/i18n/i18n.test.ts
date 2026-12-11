@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
-import { STORAGE_KEY, createI18n, setLanguage } from './index';
+import indexHtml from '../../index.html?raw';
+import { DEFAULT_LANGUAGE, STORAGE_KEY, createI18n, setLanguage } from './index';
 import en from './en.json';
 import es from './es.json';
 import { saveLanguageChoice, setBrowserLanguages } from '../test-utils';
@@ -123,5 +124,13 @@ describe('translation files (criterion 6)', () => {
         expect(text, `${lang}:${key}`).toEqual(expect.stringMatching(/\S/));
       }
     }
+  });
+});
+
+describe('static document language (criterion 5)', () => {
+  it('declares the default language in index.html, before any script runs', () => {
+    const declared = /<html[^>]*\blang="([^"]+)"/.exec(indexHtml)?.[1];
+
+    expect(declared).toBe(DEFAULT_LANGUAGE);
   });
 });
